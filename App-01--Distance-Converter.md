@@ -58,9 +58,9 @@ The Application should:
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | No error message | didnt work |
+| 02 | Invalid unit | choice = 55 | Error Message | No error message | Continued throughout the units and appeared as 0 at the end |
+| 03 | Invalid number | choice = "miles" | Error Message | no error message | didnt work |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
