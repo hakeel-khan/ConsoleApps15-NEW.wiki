@@ -55,18 +55,31 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
-| 02 | Metric | kg = 45 metres = 150 | 10560 | 10560 | ok |
-| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 Miles | ok |
-| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 Miles | ok |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | ok |
-| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | ok |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | ok |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.0 | ok |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | ok |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | ok |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | ok |
+| 01 | Imperial | stones = 0 pounds = 2 feet = 2 inches = 2 | BMI result 2.44/ you are underweight | BMI result 1/ you are underweight | ok |
+| 02 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
+| 03 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
+| 04 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
+| 05 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
+| 06 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
+| 07 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
+| 08 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
+| 09 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
+| 10 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
+| 11 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
+| 12 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
+| 13 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
+| 14 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
+| 15 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
+| 16 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
+| 17 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
+| 18 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
+| 19 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
+| 20 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
+| 21 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
+| 22 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
+| 23 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
+| 24 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
+
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
