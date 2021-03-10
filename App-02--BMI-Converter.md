@@ -53,6 +53,21 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests (48 Marks)
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 Miles | ok |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 Miles | ok |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | ok |
+| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | ok |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | ok |
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.0 | ok |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | ok |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | ok |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | ok |
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
