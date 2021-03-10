@@ -55,8 +55,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
+| 01 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
+| 02 | Metric | miles = 2.0 | 10560 | 10560 | ok |
 | 03 | Feet to Miles | feet = 5280 | 1.0 | 1 Miles | ok |
 | 04 | Feet to Miles | feet = 10560 | 2.0 | 2 Miles | ok |
 | 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | ok |
