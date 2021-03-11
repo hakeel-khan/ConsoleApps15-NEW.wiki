@@ -63,10 +63,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 06 | Imperial| stones = 8 pounds = 5 feet = 4 inches = 5  | BMI result 29.28 / you are overweight| BMI result 29.28 / you are overweight| ok |
 | 07 | Imperial| stones = 8 pounds = 7 feet = 4 inches = 3  | BMI result 32.16/ you are Obese Class I | BMI result 32.16/ you are Obese Class I | ok |
 | 08 | Imperial| stones = 9 pounds = 8 feet = 4 inches = 7  | BMI result 31.14/ you are Obese Class I | BMI result 31.14/ you are Obese Class I | ok |
-| 09 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are Obese Class II| BMI result 0.74/ you are Obese Class II| ok |
-| 10 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are Obese Class II| BMI result 0.74/ you are Obese Class II| ok |
-| 11 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
-| 12 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
+| 09 | Imperial| stones = 9 pounds = 10 feet = 4 inches = 3  | BMI result 36.76/ you are Obese Class II| BMI result 36.76/ you are Obese Class II| ok |
+| 10 | Imperial| stones = 10 pounds = 11 feet = 4 inches = 5  | BMI result 37.79/ you are Obese Class II| BMI result 37.79/ you are Obese Class II| ok |
+| 11 | Imperial| stones = 14 pounds = 34 feet = 3 inches = 4  | BMI result 99.3/ you are Obese Class III | BMI result 99.3/ you are Obese Class III| ok |
+| 12 | Imperial| stones = 15 pounds = 16 feet = 7 inches = 3  | BMI result 0.74/ you are Obese Class III | BMI result 0.74/ you are Obese Class III| ok |
 | 13 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
 | 14 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
 | 15 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
