@@ -57,14 +57,14 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 |:---:|-----|------|------|------|------|
 | 01 | Imperial | stones = 0 pounds = 2 feet = 2 inches = 2 | BMI result 2.44/ you are underweight | BMI result 1/ you are underweight | ok |
 | 02 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
-| 03 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
-| 04 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
-| 05 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
-| 06 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
-| 07 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
-| 08 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
-| 09 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
-| 10 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
+| 03 | Imperial| stones = 3 pounds = 5 feet = 3 inches = 2  | BMI result 22.88/ you are Normal | BMI result 22.88/ you are Normal | ok |
+| 04 | Imperial| stones = 3 pounds = 5 feet = 3 inches = 3  | BMI result 21.72/ you are Normal | BMI result 21.72/ you are Normal | ok |
+| 05 | Imperial| stones = 4 pounds = 2 feet = 3 inches = 3  | BMI result 26.81/ you are overweight | BMI result 26.81/ you are overweight | ok |
+| 06 | Imperial| stones = 8 pounds = 5 feet = 4 inches = 5  | BMI result 29.28 / you are overweight| BMI result 29.28 / you are overweight| ok |
+| 07 | Imperial| stones = 8 pounds = 7 feet = 4 inches = 3  | BMI result 32.16/ you are Obese Class I | BMI result 32.16/ you are Obese Class I | ok |
+| 08 | Imperial| stones = 9 pounds = 8 feet = 4 inches = 7  | BMI result 31.14/ you are Obese Class I | BMI result 31.14/ you are Obese Class I | ok |
+| 09 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are Obese Class II| BMI result 0.74/ you are Obese Class II| ok |
+| 10 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are Obese Class II| BMI result 0.74/ you are Obese Class II| ok |
 | 11 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
 | 12 | Imperial| stones = 0 pounds = 8 feet = 7 inches = 3  | BMI result 0.74/ you are underweight | BMI result 0.74/ you are underweight | ok |
 | 13 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
