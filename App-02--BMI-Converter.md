@@ -67,18 +67,18 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 10 | Imperial| stones = 10 pounds = 11 feet = 4 inches = 5  | BMI result 37.79/ you are Obese Class II| BMI result 37.79/ you are Obese Class II| ok |
 | 11 | Imperial| stones = 14 pounds = 34 feet = 3 inches = 4  | BMI result 99.3/ you are Obese Class III | BMI result 99.3/ you are Obese Class III| ok |
 | 12 | Imperial| stones = 15 pounds = 16 feet = 7 inches = 3  | BMI result 0.74/ you are Obese Class III | BMI result 0.74/ you are Obese Class III| ok |
-| 13 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
-| 14 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
-| 15 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
-| 16 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
-| 17 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
-| 18 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
-| 19 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
-| 20 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
-| 21 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
-| 22 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
-| 23 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
-| 24 | Metric | kg = 1.0 metres = 1.0 | BMI result 1/ you are underweight | BMI result 1/ you are underweight | ok |
+| 13 | Metric | kg = 2 metres = 2 | BMI result 0.5/ you are underweight | BMI result 0.5/ you are underweight | ok |
+| 14 | Metric | kg = 3 metres = 4 | BMI result 0.19/ you are underweight | BMI result 0.19/ you are underweight | ok |
+| 15 | Metric | kg = 90 metres = 2 | BMI result 22.5/ you are Normal | BMI result 22.5/ you are Normal | ok |
+| 16 | Metric | kg = 200 metres = 3 | BMI result 22.22/ you are Normal | BMI result 22.22/ you are Normal| ok |
+| 17 | Metric | kg = 115 metres = 2 | BMI result 28.75/ you are Overweight| BMI result 28.75/ you are Overweight| ok |
+| 18 | Metric | kg = 110 metres = 2 | BMI result 27.5/ you are Overweight| BMI result 27.5/ you are Overweight| ok |
+| 19 | Metric | kg = 270 metres = 3 | BMI result 30/ you are Obese Class I| BMI result 30/ you are Obese Class I	| ok |
+| 20 | Metric | kg = 290 metres = 3 | BMI result 32.22/ you are Obese Class I| BMI result 32.22/ you are Obese Class I	| ok |
+| 21 | Metric | kg = 330 metres = 3 | BMI result 36.67/ you are Obese Class II| BMI result 36.67/ you are Obese Class II| ok |
+| 22 | Metric | kg = 340 metres = 3 | BMI result 37.78/ you are Obese Class II| BMI result 37.78/ you are Obese Class II| ok |
+| 23 | Metric | kg = 300 metres = 2 | BMI result 75/ you are Obese Class III| BMI result 75/ you are Obese Class III| ok |
+| 24 | Metric | kg = 390 metres = 3| BMI result 43.33 / you are Obese Class III| BMI result 43.33 / you are Obese Class III| ok |
 
 
 ## Evaluation (20 Marks)
