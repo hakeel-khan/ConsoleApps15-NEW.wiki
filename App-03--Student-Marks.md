@@ -22,7 +22,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Use Case Diagram (12 Marks)
 ![Case Diagram](https://github.com/hakeel-khan/ConsoleApps15-NEW/blob/master/ConsoleAppProject/Images/App%2003%20Use%20Case%20Diagram.JPG)
 ### UML: Class Diagram (16 Marks)
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
+![Class Diagram](https://github.com/hakeel-khan/ConsoleApps15-NEW/blob/master/ConsoleAppProject/Images/App%2003-%20Class%20Diagram.JPG)
 ## Testing
 ### Example Screen Shots (36 Marks)
 ![ScreenShots](https://github.com/hakeel-khan/ConsoleApps15-NEW/blob/master/ConsoleAppProject/Images/App%2003-%20Screenshot%20testing%201.JPG)
