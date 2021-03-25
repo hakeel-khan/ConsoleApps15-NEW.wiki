@@ -25,7 +25,9 @@ The first version of this application will allow a tutor to enter a single mark 
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
 ## Testing
 ### Example Screen Shots (36 Marks)
-![ScreenShots](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
+![ScreenShots](https://github.com/hakeel-khan/ConsoleApps15-NEW/blob/master/ConsoleAppProject/Images/App%2003-%20Screenshot%20testing%201.JPG)
+![ScreenShots](https://github.com/hakeel-khan/ConsoleApps15-NEW/blob/master/ConsoleAppProject/Images/App%2003-%20Screenshot%20Testing%202.JPG)
+![ScreenShots](https://github.com/hakeel-khan/ConsoleApps15-NEW/blob/master/ConsoleAppProject/Images/App%2003-%20Screenshot%20testing%203.JPG)
 ### Results of Unit Testing (44 Marks)
 ![Unit Testing](https://github.com/hakeel-khan/ConsoleApps15-NEW/blob/master/ConsoleAppProject/Images/app%2003%20unit%20testing.JPG)
 ## Evaluation (20 Marks)
