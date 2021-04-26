@@ -33,8 +33,8 @@ The user can:-
 *NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. An improvement would be to finish off the program with all the features
+2. Make the likes and unlike feature work
+3. An extension would be turn it into a web app application
+4. Allow the user to add comments to whatever post they would like to choose from
+5. Make it look more professional add spaces between the question for example the when we click on post image looks all cramped.
