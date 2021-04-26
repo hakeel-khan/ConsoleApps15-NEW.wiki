@@ -27,7 +27,8 @@ The user can:-
 ### UML: Class Diagram (14 marks)
 ![Class Diagram](https://github.com/hakeel-khan/ConsoleApps15-NEW/blob/master/ConsoleAppProject/Images/class%20diagram%20app%2004.JPG)
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+![Testing](https://github.com/hakeel-khan/ConsoleApps15-NEW/blob/master/ConsoleAppProject/Images/Testing%201st%20pic%20app%2004.JPG)
+![Testing](https://github.com/hakeel-khan/ConsoleApps15-NEW/blob/master/ConsoleAppProject/Images/testing%202nd%20pic%20app%2004.JPG)
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
